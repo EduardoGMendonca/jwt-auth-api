@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+
+# Ambiente Virtual
+.venv/
+
+# Variáveis de Ambiente e Arquivos de Configuração
+.env
